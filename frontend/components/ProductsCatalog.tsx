@@ -144,7 +144,7 @@ export default function ProductsCatalog() {
         <div className="flex flex-col gap-4 border-b border-gray-200 pb-6 md:flex-row md:items-end md:justify-between">
           <div>
             <h2 className="text-2xl  font-Plus Jakarta Sans font-extrabold uppercase text-[#0b1a33] md:text-3xl">
-              Filtration Products
+              EXPLORE OUR FILTRATION PRODUCTS
             </h2>
             <p className="mt-1 font-[family-name:var(--font-jakarta)] text-[12px] text-gray-500">
               Showing {visible.length} of {filtered.length} products

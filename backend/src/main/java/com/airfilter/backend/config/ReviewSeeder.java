@@ -23,7 +23,7 @@ public class ReviewSeeder implements CommandLineRunner {
         repo.save(make("Philippa Jenkins", "/clients/philippa.jpg",
                 "Just visited the shop for a tri walker for my 91 year old mum. Staff are very welcoming, amazing and extremely helpful. They helped mum pick out a walker and adjusted the brakes for her 5* service."));
         repo.save(make("Ernie Curl", "/clients/ernie.jpg",
-                "Fantastic service collected my father in laws scooter helped us get the right one for his needs. Friendly service no pressure highly recommended before you go anywhere else. Thank you so much SAM and MATT."));
+                "The team helped us identify a suitable filtration solution for our industrial application. Their technical guidance, clear communication, and attention to our requirements made the selection process straightforward and helped us plan our filtration needs more effectively."));
     }
 
     private Review make(String name, String image, String message) {

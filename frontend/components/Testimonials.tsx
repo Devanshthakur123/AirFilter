@@ -76,12 +76,10 @@ export default function Testimonials() {
         {/* Heading */}
         <div className="text-center">
           <h2 className="text-3xl font-bold text-white md:text-4xl lg:text-[40px]">
-            What Our Clients Say
+            Trusted By Industry Professionals
           </h2>
           <p className="mx-auto mt-4 max-w-2xl font-[family-name:var(--font-jakarta)] text-sm leading-relaxed text-white/90 md:text-base">
-            We guarantee that all our products meet stringent international
-            standards and specifications. We offer a full range of services to
-            streamline the product procurement process.
+            We aim to build lasting customer relationships through reliable filtration solutions, responsive technical support, and a commitment to meeting the evolving needs of industrial operations across diverse sectors.															
           </p>
         </div>
 

@@ -2,12 +2,12 @@ import Image from "next/image";
 import Link from "next/link";
 
 const products = [
-  { title: "Equipment", image: "/products/equipment.png", href: "/products" },
-  { title: "Monitoring", image: "/products/monitoring.png", href: "/products" },
-  { title: "Media", image: "/products/media.png", href: "/products" },
-  { title: "Filters", image: "/products/filters.png", href: "/products" },
-  { title: "Accessories", image: "/products/accessories.png", href: "/products" },
-  { title: "Replacement Parts", image: "/products/replacement-parts.png", href: "/products" },
+  { title: "Industrial Gas Filters", image: "/products/equipment.png", href: "/products" },
+  { title: "Compressed Air Filters", image: "/products/monitoring.png", href: "/products" },
+  { title: "Gas Filter Housings", image: "/products/media.png", href: "/products" },
+  { title: "Industrial Dust Collectors", image: "/products/filters.png", href: "/products" },
+  { title: "HVAC Air Filters", image: "/products/accessories.png", href: "/products" },
+  { title: "Replacement Filter Cartridges", image: "/products/replacement-parts.png", href: "/products" },
 ];
 
 export default function ProductCenter() {
@@ -17,7 +17,7 @@ export default function ProductCenter() {
         {/* Heading */}
         <div className="text-center">
           <h2 className="text-3xl font-extrabold uppercase text-white md:text-4xl lg:text-[40px]">
-            Product Center
+            Our Filtration Products
           </h2>
           <div className="mx-auto mt-4 h-[3px] w-16 bg-white" />
         </div>

@@ -4,7 +4,7 @@ import Link from "next/link";
 const posts = [
   {
     category: "Technology",
-    title: "How to Select the Right Air Filter for Your Application",
+    title: "Understanding Industrial Gas Filtration and Its Importance in Modern Manufacturing",
     date: "August 2026",
     read: "4 min read",
     image: "/blog/blog1.jpg",
@@ -12,7 +12,7 @@ const posts = [
   },
   {
     category: "Industry",
-    title: "Why Air Quality Matters in Pharmaceutical Manufacturing",
+    title: "How Advanced Air Filtration Improves Efficiency Across Chemical and Power Industries",
     date: "August 2026",
     read: "5 min read",
     image: "/blog/blog2.jpg",
@@ -20,7 +20,7 @@ const posts = [
   },
   {
     category: "Engineering",
-    title: "HEPA vs ULPA: Understanding the Difference",
+    title: "Choosing the Right Industrial Filter for Reliable Performance and Long-Term Equipment Protection",
     date: "July 2026",
     read: "7 min read",
     image: "/blog/blog3.jpg",
@@ -38,11 +38,10 @@ export default function BlogPreview() {
             Insights &amp; Knowledge
           </p>
           <h2 className="mt-2 text-2xl font-Montserrat font-extrabold uppercase text-black sm:text-3xl md:text-4xl lg:text-[40px]">
-            Engineering insights for a cleaner future
+            Blogs &amp; Industry Insights
           </h2>
-          <p className="mx-auto mt-4 max-w-2xl font-Plus Jakarta Sans text-sm leading-relaxed text-gray-500 md:text-base">
-            Explore technical insights, filtration guides, industry trends and
-            practical knowledge from our engineering team.
+          <p className="mx-auto mt-4 max-w-2xl font-[family-name:var(--font-jakarta)] text-sm leading-relaxed text-gray-500 md:text-base">
+            Explore expert insights, filtration technologies, industry trends, and practical guidance to support cleaner processes and reliable industrial operations.
           </p>
         </div>
 

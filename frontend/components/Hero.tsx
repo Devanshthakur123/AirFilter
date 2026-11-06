@@ -17,15 +17,13 @@ export default function Hero() {
 
       <div className="relative z-10 w-full px-5 pt-28 md:px-12 lg:px-[4vw] lg:pt-[7vw]">
         <h1 className="text-3xl font-bold uppercase leading-tight tracking-[-0.025em] text-white sm:text-4xl md:text-5xl lg:text-[5vw] lg:leading-[1.1]">
-          11 Years of Rich Experience
+          Filtration Solutions Across Industries
         </h1>
 
         <div className="my-5 h-[3px] w-16 bg-white lg:my-[2vw] lg:h-[0.25vw] lg:w-[5vw]" />
 
         <p className="max-w-2xl font-medium text-base leading-relaxed text-white/90 md:text-lg lg:max-w-[68%] lg:text-[1.35vw]">
-          We have skillful production teams and excellent management groups
-          with rich experience in air filter and color steel sandwich panel
-          field over decades.
+          We deliver dependable filtration and air treatment solutions designed to help industrial facilities protect equipment, improve process reliability, and maintain cleaner operating environments across demanding applications.							
         </p>
 
         <Link

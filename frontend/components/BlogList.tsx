@@ -87,11 +87,10 @@ export default function BlogList() {
               Insights &amp; Knowledge
             </p>
             <h2 className="mt-2 text-2xl font-extrabold uppercase text-[#0b1a33] md:text-4xl">
-              Engineering Insights for a Cleaner Future
+              Blogs & Industry Insights
             </h2>
             <p className="mx-auto mt-3 max-w-xl font-[family-name:var(--font-jakarta)] text-[13px] text-gray-500">
-              Explore technical insights, filtration guides, industry trends and practical
-              knowledge from our engineering team.
+              Explore expert insights, filtration technologies, industry trends, and practical guidance to support cleaner processes and reliable industrial operations.			
             </p>
           </div>
 

@@ -61,11 +61,11 @@ export default function ContactSection() {
             <div className="mt-3 h-px w-full bg-gray-300" />
 
             <h2 className="mt-8 text-4xl font-extrabold leading-tight text-[#0b1a33] md:text-5xl">
-              We&apos;re Here to Help
+              Let&apos;s Build Something Better Together.
             </h2>
             <p className="mt-5 max-w-sm font-[family-name:var(--font-jakarta)] text-[14px] leading-relaxed text-gray-600">
-              Have questions or need assistance? Reach out to our support team
-              via the form, phone, or email.
+              Expert assistance for your industrial automation and engineering
+              requirements.
             </p>
 
             <p className="mt-10 text-[12px] font-bold uppercase tracking-wide text-[#0b1a33]">

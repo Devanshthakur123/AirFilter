@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
-const points = ["Advanced Technology", "Quality Manufacturing", "Customized Engineering"];
+const points = ["Industry Expertise", "Quality-Focused Solutions", "Customer-Centric Support",];
 
 export default function WhoWeAre() {
   return (
@@ -26,12 +26,10 @@ export default function WhoWeAre() {
             Who We Are
           </p>
           <h2 className="mt-3 font-Montserrat text-3xl font-extrabold leading-tight text-[#0b1a33] md:text-4xl lg:text-[44px]">
-            Engineering Cleaner, Safer and More Efficient Environments
+            Your Trusted Partner for Industrial Excellence.
           </h2>
           <p className="mt-5 max-w-xl font-Plus Jakarta Sans text-sm leading-relaxed text-gray-500 md:text-base">
-            With advanced filtration technology and engineering expertise, we
-            develop reliable solutions for demanding industrial, commercial and
-            critical environments.
+            We believe every industrial challenge deserves a practical,and well-engineered solution.Our approach combines technical understanding,quality commitment and-focused service to deliver sulutions that meet real-world industrial requirements.							
           </p>
 
           <ul className="mt-6 flex flex-col gap-4">
@@ -50,7 +48,7 @@ export default function WhoWeAre() {
             href="/about"
             className="mt-8 inline-flex items-center gap-2 rounded-md bg-[#3B5998] px-6 py-3 font-[family-name:var(--font-jakarta)] text-[13px] font-semibold text-white shadow-md transition hover:bg-[#2f4a82]"
           >
-            Discover Our Company <span>→</span>
+            Discover Our Solutions <span>→</span>
           </Link>
         </div>
       </div>

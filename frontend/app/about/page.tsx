@@ -7,7 +7,7 @@ export default function AboutPage() {
     <>
       <PageBanner
         title="About Us"
-        text="We have skillful production teams and excellent management groups with rich experience in air filter and color steel sandwich panel field over decades."
+        text="Engineering innovative industrial solutions through technology, precision, and expertise. At Thinkbotic Technology, we help businesses build smarter, safer, and more efficient production environments.						"
         image="/about/about-hero.png"
       />
       <WhoWeAre />

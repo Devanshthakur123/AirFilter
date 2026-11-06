@@ -13,6 +13,9 @@ const products = ["Product 1", "Product 1", "Product 1"];
 const heading = "text-[20px] font-medium text-white lg:text-[1.45vw]";
 const item =
   "text-[13px] font-semibold uppercase text-white hover:text-blue-300 lg:whitespace-nowrap lg:text-[0.9vw]";
+// Address ke liye: nowrap nahi hai, taaki text neeche wrap ho
+const addressItem =
+  "text-[13px] font-semibold uppercase text-white break-words lg:text-[0.9vw]";
 const list = "mt-6 flex flex-col gap-5 lg:mt-[2vw] lg:gap-[1.7vw]";
 
 export default function Footer() {
@@ -64,12 +67,15 @@ export default function Footer() {
         </div>
 
         {/* Contact */}
-        <div>
+        <div className="min-w-0">
           <h3 className={heading}>Contact</h3>
           <ul className="mt-6 flex flex-col gap-4 lg:mt-[2vw] lg:gap-[1vw]">
             <li className={item}>📞 +91 9743877433</li>
             <li className={item}>✉️ thinkboticm@gmail.com</li>
-            <li className={item}>📍 Office Address</li>
+            <li className={addressItem}>
+              📍 3rd Floor, E-14, Block E, Noida Sector 3, Noida, Uttar Pradesh
+              201301
+            </li>
           </ul>
         </div>
       </div>
